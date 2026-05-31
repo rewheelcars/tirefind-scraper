@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: tirefind-scraper
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn scraper:app
+    plan: free
